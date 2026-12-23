@@ -41,6 +41,8 @@
 
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 
+      inputs.oneclient.packages.${pkgs.stdenv.hostPlatform.system}.default
+
       eduvpn-client
 
       libreoffice
