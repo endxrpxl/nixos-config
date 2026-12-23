@@ -1,6 +1,6 @@
 { self, inputs, ... }: {
   flake.nixosModules.base =
-    { pkgs, ... }:
+    { pkgs, lib, ... }:
     {
       imports = [
         inputs.home-manager.nixosModules.default
@@ -41,7 +41,7 @@
 
       # Tracks the newest kernel for hardware support. Laptop-era hardware in
       # particular is usually supported before it reaches the LTS series.
-      boot.kernelPackages = pkgs.linuxPackages_latest;
+      boot.kernelPackages = lib.mkDefault pkgs.linuxPackages_latest;
 
       networking = {
         networkmanager.enable = true;
