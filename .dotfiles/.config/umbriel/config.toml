@@ -319,5 +319,4 @@ default_maximize = true
 # session-quit asks for confirmation.
 "Ctrl+Alt+Delete" = "session-quit"
 
-# Any input wakes the monitors again.
-"Mod+Shift+P" = { action = "dpms-off", repeat = false }
+"Mod+Tab" = "window-focus-next"
