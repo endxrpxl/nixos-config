@@ -35,9 +35,9 @@
     # to umbriel.cachix.org. No nixpkgs follows: the cached store paths are
     # built against umbriel's own locked nixpkgs and would not match ours.
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
-
-    oneclient = {
-      url = "github:endxrpxl/OneClient-nix";
+    # Picks up Claude Code releases within hours. nixpkgs lags by days.
+    claude-code = {
+      url = "github:sadjow/claude-code-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
